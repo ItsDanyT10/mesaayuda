@@ -1,0 +1,210 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* ===== Fondo degradado ===== */
+body {
+    background: linear-gradient(135deg, #1e90ff, #4facfe);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 40px 15px;
+}
+
+/* ===== Contenedor principal ===== */
+.container {
+    background: #fff;
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===== Animación ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Encabezados ===== */
+.container h2 {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container h3 {
+    margin: 20px 0 10px;
+    color: #444;
+    font-size: 20px;
+}
+
+/* ===== Mensajes ===== */
+.mensaje {
+    background: #eaf6ff;
+    border-left: 5px solid #007AFF;
+    color: #333;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* ===== Formulario ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: 600;
+    color: #444;
+}
+
+input[type="text"],
+textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s;
+    width: 100%;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #007AFF;
+    box-shadow: 0 0 5px rgba(0, 122, 255, 0.4);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* ===== Botón ===== */
+button {
+    background-color: #007AFF;
+    color: #fff;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #005FCC;
+    transform: scale(1.02);
+}
+
+/* ===== Tabla ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #007AFF;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+td {
+    font-size: 14px;
+    color: #333;
+}
+
+tr:hover {
+    background: #f9f9f9;
+}
+
+/* ===== Estados de tickets (colores) ===== */
+td.estado-pendiente {
+    color: #d35400;
+    font-weight: bold;
+}
+td.estado-abierto {
+    color: #2980b9;
+    font-weight: bold;
+}
+td.estado-resuelto {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* ===== Enlaces ===== */
+a {
+    display: inline-block;
+    margin: 10px 0;
+    padding: 8px 15px;
+    background: #e74c3c;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+a:hover {
+    background: #c0392b;
+    transform: scale(1.02);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    th {
+        display: none;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 10px;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+
+    td:last-child {
+        border-bottom: none;
+    }
+}
